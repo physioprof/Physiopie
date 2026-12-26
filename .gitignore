@@ -1,0 +1,15 @@
+# Secrets & API keys
+secrets.toml
+.streamlit/secrets.toml
+.env
+
+# Local SQLite database (saved patient visits/notes)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
